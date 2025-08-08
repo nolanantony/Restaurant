@@ -1,0 +1,92 @@
+#mainhead { 
+    text-align: center;
+    font-family: 'Tangerine', serif;
+    font-size: 50px;
+    font-weight: 250px;
+    text-shadow: 4px 4px 4px #aaa;
+}
+#nav { 
+    text-align: center;
+    list-style-type : none; 
+    display : flex; 
+    justify-content: center;
+    align-items: center;
+}
+.link { 
+    margin: 7px;
+}
+#background { 
+    background-image: url('https://media.istockphoto.com/id/1294097853/vector/indian-flag-colours-tricolor-horizontal-vector-backgrounds-of-three-very-light-pastel-shades.jpg?s=612x612&w=0&k=20&c=x3lH8fuEKqR8XokO1PEk6OoWNJKH52UonPfAzUC13rA=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#about { 
+    text-align: center;
+}
+#menu { 
+    text-align: center;
+}
+#menuwhole { 
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: center;
+}
+.menucard { 
+    border: 1px solid;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    margin: 10px ;
+    height: 125px;
+    width: 200px;
+    text-align: center;
+    /* padding: 3px; */
+}
+
+#contact { 
+    text-align: center;
+}
+#reservation { 
+    font-family: 'Tangerine', serif;
+    font-size:30px; 
+    font-weight: bold;
+}
+#res { 
+    padding: 10px;
+    margin: auto;
+    text-align: center;
+    border: 2px double; 
+    border-radius: 10px;
+    width: 600px;
+    height: 150px;
+}
+
+.typebox { 
+    height: 20px;
+    width: 150px;
+    margin: auto;
+    border-radius: 5px;
+    margin-top: 10px; 
+
+}
+
+#timee, #datee { 
+    padding: 3px;
+    margin: auto;
+    text-align: center;
+    
+}
+#messagearea { 
+    height: 50px;
+    width: 450px;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#formys { 
+    text-align: center;
+    margin: auto;
+    
+}
