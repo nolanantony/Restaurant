@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body id="back">
+    <div class="container">
+        <h2 id="reservation">Make a reservation :</h2>
+        <div class="res">
+        <form id="res_form" action="/reservation" method="POST">
+            <div class="form_ele">
+                <span class="label_text">Name:</span>
+            <input class="typebox" id="name" name="name" placeholder="Name" value="" type="text">
+            </div>
+
+            <div class="form_ele">
+                <span class="label_text">Phone number:</span>
+            <input class="typebox" type="number" id="phno" name="phno" placeholder="Phone Number" required>
+            </div>
+
+            <div class="form_ele">
+                <span class="label_text">email:</span>
+            <input class="typebox" type="email" id="email" name="email" placeholder="Email" required>
+            </div>
+            <br>
+
+            <label for="messagearea" class="label-text">Any suggestions or any feedback?</label>
+            <input type="textarea" placeholder="Message" id="messagearea" style="font-size: larger;">
+            <br><br>
+        </form>
+        <button type="submit" id="rsv_btn" class="reserve_btn" onclick="show_res_details()">Reserve a table</button>
+        </div>
+
+        <hr>
+
+        <div class="res" id="details" style="display: none;">
+            <center><h2>Reservation successful</h2></center>
+            <div class="form_ele">
+                <span class="label_text">Name: </span>
+                <span class="typebox" id="_name"></span>
+            </div>
+            <div class="form_ele">
+                <span class="label_text">phone number: </span>
+                <span class="typebox" id="_phno"></span>
+            </div>
+            <div class="form_ele">
+                <span class="label_text">email: </span>
+                <span class="typebox" id="_email"></span>
+            </div>
+            <div class="form_ele" style="flex-direction: column;"> 
+                <span class="label_text" style="width: 100%;">Additional Message: </span>
+                <span class="typebox" id="_addMsg" style="width: 100%; height: 100px; padding: 10px; margin: 10px;"></span>
+            </div>
+        </div>
+    </div>
+    <script src="clientScript.js"></script>
+</body>
+</html>
+
+<!-- css
+#mainhead { 
+    text-align: center;
+    font-family: 'Tangerine', serif;
+    font-size: 50px;
+    font-weight: 250px;
+    text-shadow: 4px 4px 4px #aaa;
+}
+#nav { 
+    text-align: center;
+    list-style-type : none; 
+    display : flex; 
+    justify-content: center;
+    align-items: center;
+}
+.link { 
+    margin: 7px;
+}
+#background { 
+    background-image: url('https://media.istockphoto.com/id/1294097853/vector/indian-flag-colours-tricolor-horizontal-vector-backgrounds-of-three-very-light-pastel-shades.jpg?s=612x612&w=0&k=20&c=x3lH8fuEKqR8XokO1PEk6OoWNJKH52UonPfAzUC13rA=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#about { 
+    text-align: center;
+}
+#menu { 
+    text-align: center;
+}
+#menuwhole { 
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: center;
+}
+.menucard { 
+    border: 1px solid;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    margin: 10px ;
+    height: 125px;
+    width: 200px;
+    text-align: center;
+    /* padding: 3px; */
+}
+
+#contact { 
+    text-align: center;
+}
+#reservation { 
+    font-family: 'Tangerine', serif;
+    font-size:30px; 
+    font-weight: bold;
+}
+
+.res { 
+    padding: 10px;
+    margin: auto;
+    border: 1px;
+    border-style: solid;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    border-radius: 10px;
+    border-color: dodgerblue;
+    width: 600px;
+    height: 300px;
+}
+
+.typebox { 
+    height: 25px;
+    width: 300px;
+    margin: auto;
+    border-radius: 5px;
+    border-width: 1px;
+}
+
+#timee, #datee { 
+    padding: 3px;
+    margin: auto;
+    text-align: center;
+    
+}
+#messagearea { 
+    height: 50px;
+    width: 450px;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+/* #formys { 
+    text-align: center;
+    margin: auto;
+    
+} */
+
+/* my styles start here: */
+
+.label_text{
+    padding: auto;
+    margin-right: 10px;
+    width: 25%;
+    height: 25px;
+}
+
+.form_ele{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.reserve_btn{
+    width: 200px;
+    height: 30px;
+    background-color: rgb(103, 219, 237);
+    color: rgb(7, 0, 0);
+    border-radius: 10px;
+    font-size: large;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+} -->
+
+<!-- js}-->

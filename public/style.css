@@ -49,26 +49,35 @@
 }
 #reservation { 
     font-family: 'Tangerine', serif;
-    font-size:30px; 
+    font-size:50px; 
     font-weight: bold;
+    color : black; 
+    margin-top: 10px; 
+    margin-bottom:10px; 
 }
-#res { 
+
+.res {
+    backdrop-filter: blur(2px); 
     padding: 10px;
     margin: auto;
-    text-align: center;
-    border: 2px double; 
+    border: 5px;
+    border-style: solid;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right:10px;
     border-radius: 10px;
+    border-color: rgb(136, 46, 46);
     width: 600px;
-    height: 150px;
+    height: 300px;
 }
 
 .typebox { 
-    height: 20px;
-    width: 150px;
+    height: 25px;
+    width: 300px;
     margin: auto;
     border-radius: 5px;
-    margin-top: 10px; 
-
+    border-width: 1px;
 }
 
 #timee, #datee { 
@@ -79,14 +88,57 @@
 }
 #messagearea { 
     height: 50px;
-    width: 450px;
+    width: 100%;
     border-radius: 5px;
     margin: auto;
     margin-top: 10px;
     margin-bottom: 10px;
 }
-#formys { 
+/* #formys { 
     text-align: center;
     margin: auto;
     
+} */
+
+/* my styles start here: */
+
+.label_text{
+    padding: auto;
+    margin-right: 10px;
+    width: 25%;
+    height: 25px;
+}
+
+.form_ele{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.reserve_btn{
+    width: 200px;
+    height: 30px;
+    background-color: rgb(136, 46, 46);
+    color: white;
+    border-radius: 10px;
+    font-size: large;
+}
+
+.container{
+    
+    margin-top:120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#back { 
+    background-image : url('https://previews.123rf.com/images/frenta/frenta1508/frenta150800022/44164249-background-with-american-indian-traditional-patterns-and-stucco-texture.jpg'); 
+    background-size:cover; 
+    background-repeat:no-repeat; 
+    background-attachment:fixed;
 }

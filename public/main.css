@@ -1,0 +1,93 @@
+body { 
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/042/664/565/small_2x/luminous-light-yellow-gold-saffron-blank-horizontal-background-adorned-with-citrus-mandala-artwork-vector.jpg');
+    background-size: cover; 
+    background-repeat : no-repeat; 
+    background-attachment: fixed;
+    background-position: center;
+     
+}
+#tag { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;
+    min-height:700px;
+    margin : 0;
+}
+
+#name { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 30vh;
+    color : rgb(116, 66, 42);
+    height: 75px; 
+    
+}
+
+#heading { 
+    font-size : 100px;
+    font-family : 'Roboto Condensed', sans-serif;
+    font-optical-sizing: auto; 
+    font-weight : 900;
+    font-style : normal; 
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.gradient-btn{
+    border-radius: 10px;
+  display: inline-block;
+    padding: 1em 2em;
+    
+  color: #b2876f;
+    margin-top:2rem;
+    font-weight: bold;
+    font-size: 0.678rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+  background: linear-gradient(to right, rgba(#b2876f, 0) 25%, rgba(#b2876f, .8) 75%);
+  background-position: 1% 50%;
+  background-size: 400% 300%;
+  border: 1px solid #b2876f;
+  @include transition;
+  
+  &:hover{
+    color: rgb(116, 66, 42);
+      color: rgb(116, 66, 42);
+      background-position: 99% 50%;
+  }
+}
+
+.navbar { 
+    float : left; 
+    display : flex; 
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    color :rgb(116, 66, 42);
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+li { 
+    margin : 7px; 
+}
+
+a { 
+    color :rgb(116, 66, 42); 
+    text-decoration : none; 
+    margin: 10px; 
+    
+}
+
+.navlist { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    float: right;
+}
